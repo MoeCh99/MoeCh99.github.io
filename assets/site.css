@@ -1,0 +1,31 @@
+:root{color-scheme:light dark;--bg:light-dark(#f6e6c3,#1c1722);--ink:light-dark(#2b2233,#f4ecdf);--soft:light-dark(#5a4d5f,#c9bfcf);--card:light-dark(#fffaf0,#272030);--line:light-dark(#e2cfa6,#3a3044);--sea:light-dark(#1fb7c9,#127b88);--sea2:light-dark(#5fd8e0,#1e98a3);--acc:#ffd23f}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;overflow-x:clip}
+a{color:inherit}
+.top{background:linear-gradient(var(--sea),var(--sea2));padding:2.2rem max(5vw,16px) 2.4rem;color:#fff}
+.wrap{max-width:820px;margin:0 auto}
+.crumb{font-weight:700;font-size:15px;margin:0 0 1rem}
+.crumb a{color:#fff}
+h1{font:800 clamp(32px,6vw,50px)/1.05 system-ui,sans-serif;letter-spacing:-.01em;margin:0 0 .3em;text-shadow:0 3px 0 #2b2233}
+.lead{font-weight:700;margin:0;max-width:36em}
+.band{padding:clamp(20px,4vw,44px) max(5vw,16px)}
+.board{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,32px)}
+h2{font:800 22px/1.2 system-ui,sans-serif;margin:1.4em 0 .3em}
+h2:first-child{margin-top:0}
+p,li{margin:.4em 0}
+ul{padding-left:1.2em}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12em),1fr));gap:12px;margin:0 0 1.4em}
+.big div{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--bg)}
+.big b{display:block;font:800 19px/1.2 system-ui,sans-serif}
+.big span{color:var(--soft);font-size:15px}
+.date,.foot{color:var(--soft);font-size:15px}
+.foot{text-align:center;padding:0 16px 32px}
+.hero{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.hero img{width:96px;height:96px;border-radius:22px;border:3px solid #2b2233}
+.feature{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);margin:0 0 1.2em}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:1.2em 0}
+.shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.pill{display:inline-block;background:var(--acc);color:#2b2233;font-weight:800;border-radius:999px;padding:8px 18px;border:3px solid #2b2233;text-decoration:none}
+.game{display:flex;gap:16px;align-items:center;text-decoration:none;border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--bg)}
+.game img{width:72px;height:72px;border-radius:16px}
+.game b{font-size:20px}
