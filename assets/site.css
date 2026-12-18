@@ -27,5 +27,5 @@ ul{padding-left:1.2em}
 .shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
 .pill{display:inline-block;background:var(--acc);color:#2b2233;font-weight:800;border-radius:999px;padding:8px 18px;border:3px solid #2b2233;text-decoration:none}
 .game{display:flex;gap:16px;align-items:center;text-decoration:none;border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--bg)}
-.game img{width:72px;height:72px;border-radius:16px}
+.game img{width:72px;height:72px;border-radius:16px;flex:none}
 .game b{font-size:20px}
